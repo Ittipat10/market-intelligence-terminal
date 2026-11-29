@@ -1765,24 +1765,6 @@
       "confidence": "98%"
     },
     {
-      "ticker": "MAR",
-      "name": "Marriott International",
-      "price": 421.01,
-      "change": 1.26,
-      "ema20_status": "Above EMA 20",
-      "ema20_value": 413.39,
-      "rsi14": 60.3,
-      "macd": {
-        "value": 7.57,
-        "signal": 10.07,
-        "histogram": -2.5,
-        "trend": "Neutral"
-      },
-      "action_signal": "WAIT",
-      "volume": "687.2K",
-      "confidence": "50%"
-    },
-    {
       "ticker": "USB",
       "name": "U.S. Bancorp",
       "price": 59.29,
@@ -1798,6 +1780,24 @@
       },
       "action_signal": "WAIT",
       "volume": "4.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "MAR",
+      "name": "Marriott International",
+      "price": 421.01,
+      "change": 1.26,
+      "ema20_status": "Above EMA 20",
+      "ema20_value": 413.39,
+      "rsi14": 60.3,
+      "macd": {
+        "value": 7.57,
+        "signal": 10.07,
+        "histogram": -2.5,
+        "trend": "Neutral"
+      },
+      "action_signal": "WAIT",
+      "volume": "687.2K",
       "confidence": "50%"
     },
     {
@@ -6937,85 +6937,121 @@
     {
       "ticker": "Silver Online Futures",
       "name": "Silver Online Futures (Proxy SI)",
-      "price": 43.17,
-      "change": 7.78,
+      "price": 43.7,
+      "change": 9.11,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 47.04,
-      "rsi14": 35.8,
+      "ema20_value": 47.09,
+      "rsi14": 37.4,
       "macd": {
-        "value": -3.82,
-        "signal": -3.42,
-        "histogram": -0.4004,
+        "value": -3.76,
+        "signal": -3.39,
+        "histogram": -0.3737,
         "trend": "Neutral"
       },
       "action_signal": "SELL",
-      "volume": "48.1K",
+      "volume": "98.0K",
       "confidence": "98%"
     },
     {
       "ticker": "Gold Online Futures",
       "name": "Gold Online Futures (Proxy GC)",
-      "price": 3639.6,
-      "change": 2.94,
+      "price": 3668.5,
+      "change": 3.75,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 3807.34,
-      "rsi14": 36.7,
+      "ema20_value": 3809.79,
+      "rsi14": 38.7,
       "macd": {
-        "value": -141.56,
-        "signal": -115.76,
-        "histogram": -25.8,
+        "value": -138.32,
+        "signal": -113.95,
+        "histogram": -24.37,
         "trend": "Neutral"
       },
       "action_signal": "SELL",
-      "volume": "124.6K",
+      "volume": "228.3K",
       "confidence": "98%"
     },
     {
       "ticker": "USD Futures",
       "name": "USD/THB Currency Futures (Proxy)",
-      "price": 34.02,
-      "change": -0.05,
-      "ema20_status": "Above EMA 20",
-      "ema20_value": 33.83,
-      "rsi14": 62.1,
+      "price": 33.89,
+      "change": -0.38,
+      "ema20_status": "At EMA 20",
+      "ema20_value": 33.84,
+      "rsi14": 54.9,
       "macd": {
-        "value": 0.1156,
-        "signal": 0.0974,
-        "histogram": 0.0182,
+        "value": 0.1061,
+        "signal": 0.0991,
+        "histogram": 0.007,
         "trend": "Bullish"
       },
-      "action_signal": "BUY",
+      "action_signal": "WAIT",
       "volume": "--",
-      "confidence": "98%"
+      "confidence": "50%"
     }
   ],
   "crypto": [
     {
-      "ticker": "XMR/USDT",
-      "name": "Monero",
-      "price": 430.51,
-      "change": 5.68,
+      "ticker": "PEPE/USDT",
+      "name": "Pepe",
+      "price": 0.0,
+      "change": 13.67,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 498.7,
-      "rsi14": 35.9,
+      "ema20_value": 0.0,
+      "rsi14": 43.9,
       "macd": {
-        "value": -32.49,
-        "signal": -26.18,
-        "histogram": -6.31,
-        "trend": "Bearish Momentum"
+        "value": -0.0,
+        "signal": -0.0,
+        "histogram": -0.0,
+        "trend": "Neutral"
       },
       "action_signal": "SELL",
-      "volume": "121.5M",
+      "volume": "258.5M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "GNO/USDT",
+      "name": "Gnosis",
+      "price": 87.5,
+      "change": 5.02,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 92.64,
+      "rsi14": 36.6,
+      "macd": {
+        "value": -5.75,
+        "signal": -5.54,
+        "histogram": -0.2147,
+        "trend": "Neutral"
+      },
+      "action_signal": "SELL",
+      "volume": "1.1M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "JUP/USDT",
+      "name": "Jupiter",
+      "price": 0.246,
+      "change": 3.41,
+      "ema20_status": "Above EMA 20",
+      "ema20_value": 0.2435,
+      "rsi14": 49.2,
+      "macd": {
+        "value": -0.0081,
+        "signal": -0.0105,
+        "histogram": 0.0024,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "BUY",
+      "volume": "20.7M",
       "confidence": "98%"
     },
     {
       "ticker": "BONK/USDT",
       "name": "Bonk",
       "price": 0.0,
-      "change": 3.5,
+      "change": 2.0,
       "ema20_status": "Below EMA 20",
       "ema20_value": 0.0,
-      "rsi14": 15.7,
+      "rsi14": 10.3,
       "macd": {
         "value": -0.0,
         "signal": -0.0,
@@ -7023,1317 +7059,165 @@
         "trend": "Bullish Momentum"
       },
       "action_signal": "WAIT",
-      "volume": "16.1M",
+      "volume": "21.6M",
       "confidence": "60%"
     },
     {
-      "ticker": "BCH/USDT",
-      "name": "Bitcoin Cash",
-      "price": 211.59,
-      "change": 2.29,
+      "ticker": "DYDX/USDT",
+      "name": "dYdX",
+      "price": 0.0681,
+      "change": 1.47,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 216.17,
-      "rsi14": 41.5,
+      "ema20_value": 0.0774,
+      "rsi14": 27.9,
       "macd": {
-        "value": -13.93,
-        "signal": -16.94,
-        "histogram": 3.01,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "99.3M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "RUNE/USDT",
-      "name": "THORChain",
-      "price": 0.5729,
-      "change": 1.01,
-      "ema20_status": "Above EMA 20",
-      "ema20_value": 0.5489,
-      "rsi14": 53.0,
-      "macd": {
-        "value": -0.0152,
-        "signal": -0.0257,
-        "histogram": 0.0105,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "BUY",
-      "volume": "3.6M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "JASMY/USDT",
-      "name": "JasmyCoin",
-      "price": 0.0031,
-      "change": 0.0,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0033,
-      "rsi14": 36.0,
-      "macd": {
-        "value": -0.0002,
-        "signal": -0.0003,
-        "histogram": 0.0,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "5.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "TRX/USDT",
-      "name": "TRON",
-      "price": 0.2993,
-      "change": -0.44,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.3081,
-      "rsi14": 34.6,
-      "macd": {
-        "value": -0.0051,
-        "signal": -0.0049,
-        "histogram": -0.0001,
-        "trend": "Bearish Breakdown"
-      },
-      "action_signal": "SELL",
-      "volume": "225.5M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "LDO/USDT",
-      "name": "Lido DAO",
-      "price": 0.2357,
-      "change": -0.54,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.2643,
-      "rsi14": 28.5,
-      "macd": {
-        "value": -0.0296,
-        "signal": -0.0307,
-        "histogram": 0.0012,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "35.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "WBNB/USDT",
-      "name": "Wrapped BNB",
-      "price": 550.31,
-      "change": -0.58,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 589.54,
-      "rsi14": 27.4,
-      "macd": {
-        "value": -38.14,
-        "signal": -39.42,
-        "histogram": 1.28,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "162.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "STX/USDT",
-      "name": "Stacks",
-      "price": 0.2645,
-      "change": -0.62,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.2749,
-      "rsi14": 41.3,
-      "macd": {
-        "value": -0.0161,
-        "signal": -0.0184,
-        "histogram": 0.0024,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "11.2M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "BNB/USDT",
-      "name": "BNB",
-      "price": 550.62,
-      "change": -0.64,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 589.8,
-      "rsi14": 28.2,
-      "macd": {
-        "value": -38.08,
-        "signal": -39.38,
-        "histogram": 1.3,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "746.0M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "XRP/USDT",
-      "name": "Ripple",
-      "price": 0.9393,
-      "change": -0.92,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.9931,
-      "rsi14": 33.6,
-      "macd": {
-        "value": -0.0689,
-        "signal": -0.0801,
-        "histogram": 0.0112,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "910.7M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "BTC/USDT",
-      "name": "Bitcoin",
-      "price": 59268.39,
-      "change": -1.0,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 64314.62,
-      "rsi14": 25.6,
-      "macd": {
-        "value": -4356.34,
-        "signal": -4467.03,
-        "histogram": 110.69,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "13.24B",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "CAKE/USDT",
-      "name": "PancakeSwap",
-      "price": 1.54,
-      "change": -1.0,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 1.63,
-      "rsi14": 35.0,
-      "macd": {
-        "value": -0.1081,
-        "signal": -0.1243,
-        "histogram": 0.0162,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "15.3M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ETH/USDT",
-      "name": "Ethereum",
-      "price": 1642.97,
-      "change": -1.09,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 1813.34,
-      "rsi14": 26.8,
-      "macd": {
-        "value": -147.59,
-        "signal": -154.21,
-        "histogram": 6.62,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "6.87B",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "BAT/USDT",
-      "name": "Basic Attention Token",
-      "price": 0.074,
-      "change": -1.4,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.092,
-      "rsi14": 30.1,
-      "macd": {
-        "value": -0.0145,
-        "signal": -0.0143,
-        "histogram": -0.0002,
-        "trend": "Neutral"
-      },
-      "action_signal": "SELL",
-      "volume": "7.3M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "KAVA/USDT",
-      "name": "Kava",
-      "price": 0.0268,
-      "change": -1.56,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.036,
-      "rsi14": 18.3,
-      "macd": {
-        "value": -0.0103,
-        "signal": -0.0104,
-        "histogram": 0.0002,
-        "trend": "Bullish Crossover"
-      },
-      "action_signal": "WAIT",
-      "volume": "16.5M",
-      "confidence": "60%"
-    },
-    {
-      "ticker": "SOL/USDT",
-      "name": "Solana",
-      "price": 70.39,
-      "change": -1.66,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 75.49,
-      "rsi14": 32.0,
-      "macd": {
-        "value": -5.82,
-        "signal": -6.65,
-        "histogram": 0.8323,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "1.39B",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "DOGE/USDT",
-      "name": "Dogecoin",
-      "price": 0.0567,
-      "change": -1.76,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0602,
-      "rsi14": 33.7,
-      "macd": {
-        "value": -0.0046,
-        "signal": -0.0052,
+        "value": -0.0089,
+        "signal": -0.0095,
         "histogram": 0.0006,
         "trend": "Bullish Momentum"
       },
       "action_signal": "WAIT",
-      "volume": "277.7M",
+      "volume": "3.1M",
       "confidence": "50%"
     },
     {
-      "ticker": "IOTA/USDT",
-      "name": "IOTA",
-      "price": 0.032,
-      "change": -1.94,
+      "ticker": "FLOW/USDT",
+      "name": "Flow",
+      "price": 0.0138,
+      "change": 1.13,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.033,
-      "rsi14": 40.4,
+      "ema20_value": 0.0163,
+      "rsi14": 23.3,
       "macd": {
-        "value": -0.0021,
+        "value": -0.0023,
         "signal": -0.0026,
-        "histogram": 0.0006,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "4.0M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "INJ/USDT",
-      "name": "Injective",
-      "price": 6.2,
-      "change": -1.95,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 6.69,
-      "rsi14": 40.7,
-      "macd": {
-        "value": -0.4233,
-        "signal": -0.3793,
-        "histogram": -0.044,
-        "trend": "Neutral"
-      },
-      "action_signal": "SELL",
-      "volume": "46.0M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "ADA/USDT",
-      "name": "Cardano",
-      "price": 0.1451,
-      "change": -2.12,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.1566,
-      "rsi14": 31.4,
-      "macd": {
-        "value": -0.0123,
-        "signal": -0.0139,
-        "histogram": 0.0017,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "109.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "FET/USDT",
-      "name": "Artificial Superintelligence",
-      "price": 0.1239,
-      "change": -2.14,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.1275,
-      "rsi14": 42.0,
-      "macd": {
-        "value": -0.0122,
-        "signal": -0.0146,
-        "histogram": 0.0024,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "110.9M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "CRO/USDT",
-      "name": "Cronos",
-      "price": 0.0391,
-      "change": -2.18,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0429,
-      "rsi14": 27.8,
-      "macd": {
-        "value": -0.0032,
-        "signal": -0.0033,
-        "histogram": 0.0001,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "2.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "WIF/USDT",
-      "name": "dogwifhat",
-      "price": 0.1402,
-      "change": -2.22,
-      "ema20_status": "Above EMA 20",
-      "ema20_value": 0.1391,
-      "rsi14": 46.3,
-      "macd": {
-        "value": -0.0101,
-        "signal": -0.0137,
-        "histogram": 0.0036,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "BUY",
-      "volume": "42.9M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "NEAR/USDT",
-      "name": "NEAR Protocol",
-      "price": 2.95,
-      "change": -2.44,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 3.23,
-      "rsi14": 36.3,
-      "macd": {
-        "value": -0.2917,
-        "signal": -0.3304,
-        "histogram": 0.0387,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "258.6M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "AVAX/USDT",
-      "name": "Avalanche",
-      "price": 6.44,
-      "change": -2.49,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 7.14,
-      "rsi14": 30.4,
-      "macd": {
-        "value": -0.5742,
-        "signal": -0.5902,
-        "histogram": 0.016,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "175.9M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ONDO/USDT",
-      "name": "Ondo",
-      "price": 0.28,
-      "change": -2.51,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.3094,
-      "rsi14": 31.4,
-      "macd": {
-        "value": -0.0287,
-        "signal": -0.0312,
-        "histogram": 0.0025,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "60.3M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ZEC/USDT",
-      "name": "Zcash",
-      "price": 715.66,
-      "change": -2.54,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 864.86,
-      "rsi14": 33.2,
-      "macd": {
-        "value": -116.43,
-        "signal": -110.37,
-        "histogram": -6.06,
-        "trend": "Neutral"
-      },
-      "action_signal": "SELL",
-      "volume": "456.6M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "XLM/USDT",
-      "name": "Stellar",
-      "price": 0.1233,
-      "change": -2.66,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.1357,
-      "rsi14": 30.1,
-      "macd": {
-        "value": -0.0101,
-        "signal": -0.0106,
-        "histogram": 0.0006,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "66.5M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "SUI/USDT",
-      "name": "Sui",
-      "price": 0.6525,
-      "change": -2.97,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.7192,
-      "rsi14": 32.3,
-      "macd": {
-        "value": -0.062,
-        "signal": -0.0666,
-        "histogram": 0.0046,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "179.6M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "BSV/USDT",
-      "name": "Bitcoin SV",
-      "price": 14.01,
-      "change": -3.01,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 14.84,
-      "rsi14": 33.9,
-      "macd": {
-        "value": -0.7256,
-        "signal": -0.7909,
-        "histogram": 0.0653,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "5.6M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "CRV/USDT",
-      "name": "Curve DAO",
-      "price": 0.1727,
-      "change": -3.09,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.2032,
-      "rsi14": 24.1,
-      "macd": {
-        "value": -0.0299,
-        "signal": -0.0321,
-        "histogram": 0.0022,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "18.6M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "UNI/USDT",
-      "name": "Uniswap",
-      "price": 4.66,
-      "change": -3.17,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 5.25,
-      "rsi14": 34.5,
-      "macd": {
-        "value": -0.5636,
-        "signal": -0.5949,
-        "histogram": 0.0313,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "201.2M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "WLD/USDT",
-      "name": "Worldcoin",
-      "price": 0.2391,
-      "change": -3.18,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.2708,
-      "rsi14": 30.1,
-      "macd": {
-        "value": -0.0386,
-        "signal": -0.045,
-        "histogram": 0.0064,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "211.0M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "HBAR/USDT",
-      "name": "Hedera",
-      "price": 0.0522,
-      "change": -3.22,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.057,
-      "rsi14": 31.3,
-      "macd": {
-        "value": -0.0053,
-        "signal": -0.0059,
-        "histogram": 0.0007,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "32.7M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "TAO/USDT",
-      "name": "Bittensor",
-      "price": 180.39,
-      "change": -3.36,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 196.02,
-      "rsi14": 34.5,
-      "macd": {
-        "value": -13.76,
-        "signal": -15.05,
-        "histogram": 1.29,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "69.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ETC/USDT",
-      "name": "Ethereum Classic",
-      "price": 5.71,
-      "change": -3.37,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 6.07,
-      "rsi14": 36.3,
-      "macd": {
-        "value": -0.3516,
-        "signal": -0.4098,
-        "histogram": 0.0582,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "17.7M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "LTC/USDT",
-      "name": "Litecoin",
-      "price": 43.57,
-      "change": -3.4,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 45.19,
-      "rsi14": 40.4,
-      "macd": {
-        "value": -2.93,
-        "signal": -3.56,
-        "histogram": 0.629,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "174.9M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ENA/USDT",
-      "name": "Ethena",
-      "price": 0.1003,
-      "change": -3.42,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.1177,
-      "rsi14": 29.4,
-      "macd": {
-        "value": -0.0192,
-        "signal": -0.0212,
-        "histogram": 0.002,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "113.9M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "LINK/USDT",
-      "name": "Chainlink",
-      "price": 9.03,
-      "change": -3.49,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 9.44,
-      "rsi14": 39.2,
-      "macd": {
-        "value": -0.5276,
-        "signal": -0.6464,
-        "histogram": 0.1188,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "176.9M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "GNO/USDT",
-      "name": "Gnosis",
-      "price": 83.05,
-      "change": -3.52,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 93.16,
-      "rsi14": 26.6,
-      "macd": {
-        "value": -6.07,
-        "signal": -5.49,
-        "histogram": -0.5768,
-        "trend": "Bearish Momentum"
-      },
-      "action_signal": "SELL",
-      "volume": "546.4K",
-      "confidence": "90%"
-    },
-    {
-      "ticker": "SEI/USDT",
-      "name": "Sei",
-      "price": 0.037,
-      "change": -3.6,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.039,
-      "rsi14": 39.7,
-      "macd": {
-        "value": -0.0036,
-        "signal": -0.0044,
-        "histogram": 0.0008,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "27.5M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "QNT/USDT",
-      "name": "Quant",
-      "price": 140.97,
-      "change": -3.68,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 156.21,
-      "rsi14": 34.9,
-      "macd": {
-        "value": -12.52,
-        "signal": -13.68,
-        "histogram": 1.16,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "39.2M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "KAS/USDT",
-      "name": "Kaspa",
-      "price": 0.0258,
-      "change": -3.74,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0275,
-      "rsi14": 35.5,
-      "macd": {
-        "value": -0.0016,
-        "signal": -0.0019,
-        "histogram": 0.0003,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "3.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ARB/USDT",
-      "name": "Arbitrum",
-      "price": 0.1107,
-      "change": -3.78,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.127,
-      "rsi14": 29.9,
-      "macd": {
-        "value": -0.0139,
-        "signal": -0.014,
-        "histogram": 0.0001,
-        "trend": "Bullish Crossover"
-      },
-      "action_signal": "WAIT",
-      "volume": "37.3M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "EGLD/USDT",
-      "name": "MultiversX",
-      "price": 2.2,
-      "change": -3.92,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 2.52,
-      "rsi14": 27.3,
-      "macd": {
-        "value": -0.2712,
-        "signal": -0.2818,
-        "histogram": 0.0107,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "9.7M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "AAVE/USDT",
-      "name": "Aave",
-      "price": 91.73,
-      "change": -3.97,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 105.08,
-      "rsi14": 28.8,
-      "macd": {
-        "value": -10.15,
-        "signal": -10.21,
-        "histogram": 0.0565,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "103.1M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "TWT/USDT",
-      "name": "Trust Wallet Token",
-      "price": 0.2912,
-      "change": -4.16,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.3374,
-      "rsi14": 24.9,
-      "macd": {
-        "value": -0.0322,
-        "signal": -0.0318,
-        "histogram": -0.0004,
-        "trend": "Bearish Momentum"
-      },
-      "action_signal": "SELL",
-      "volume": "1.8M",
-      "confidence": "90%"
-    },
-    {
-      "ticker": "AR/USDT",
-      "name": "Arweave",
-      "price": 2.17,
-      "change": -4.3,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 2.53,
-      "rsi14": 29.3,
-      "macd": {
-        "value": -0.2743,
-        "signal": -0.2816,
-        "histogram": 0.0073,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "4.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ATOM/USDT",
-      "name": "Cosmos",
-      "price": 1.17,
-      "change": -4.32,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 1.29,
-      "rsi14": 35.2,
-      "macd": {
-        "value": -0.0772,
-        "signal": -0.0819,
-        "histogram": 0.0047,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "17.5M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "PENDLE/USDT",
-      "name": "Pendle",
-      "price": 1.15,
-      "change": -4.32,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 1.38,
-      "rsi14": 21.9,
-      "macd": {
-        "value": -0.1542,
-        "signal": -0.1535,
-        "histogram": -0.0007,
-        "trend": "Bearish Breakdown"
-      },
-      "action_signal": "WAIT",
-      "volume": "23.2M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "MANA/USDT",
-      "name": "Decentraland",
-      "price": 0.0553,
-      "change": -4.36,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.061,
-      "rsi14": 30.0,
-      "macd": {
-        "value": -0.005,
-        "signal": -0.0054,
-        "histogram": 0.0004,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "6.5M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "APT/USDT",
-      "name": "Aptos",
-      "price": 0.3758,
-      "change": -4.37,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.4431,
-      "rsi14": 27.1,
-      "macd": {
-        "value": -0.0679,
-        "signal": -0.0727,
-        "histogram": 0.0048,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "16.0M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "FIL/USDT",
-      "name": "Filecoin",
-      "price": 0.5094,
-      "change": -4.55,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.6098,
-      "rsi14": 24.2,
-      "macd": {
-        "value": -0.0849,
-        "signal": -0.0905,
-        "histogram": 0.0055,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "48.2M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "CFX/USDT",
-      "name": "Conflux",
-      "price": 0.033,
-      "change": -4.61,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0354,
-      "rsi14": 37.3,
-      "macd": {
-        "value": -0.0032,
-        "signal": -0.0038,
-        "histogram": 0.0006,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "6.6M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "NEO/USDT",
-      "name": "NEO",
-      "price": 1.48,
-      "change": -4.71,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 1.63,
-      "rsi14": 29.7,
-      "macd": {
-        "value": -0.1182,
-        "signal": -0.1322,
-        "histogram": 0.0139,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "2.5M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "DOT/USDT",
-      "name": "Polkadot",
-      "price": 0.6369,
-      "change": -4.73,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.7299,
-      "rsi14": 25.0,
-      "macd": {
-        "value": -0.0776,
-        "signal": -0.083,
-        "histogram": 0.0054,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "50.7M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ALGO/USDT",
-      "name": "Algorand",
-      "price": 0.0772,
-      "change": -4.84,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0822,
-      "rsi14": 38.2,
-      "macd": {
-        "value": -0.0048,
-        "signal": -0.0059,
-        "histogram": 0.0011,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "45.1M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ENJ/USDT",
-      "name": "Enjin Coin",
-      "price": 0.0183,
-      "change": -4.87,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0198,
-      "rsi14": 34.3,
-      "macd": {
-        "value": -0.0015,
-        "signal": -0.0017,
         "histogram": 0.0002,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "2.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "AKT/USDT",
-      "name": "Akash Network",
-      "price": 0.4705,
-      "change": -4.9,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.5218,
-      "rsi14": 37.1,
-      "macd": {
-        "value": -0.0371,
-        "signal": -0.0383,
-        "histogram": 0.0013,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "1.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "OP/USDT",
-      "name": "Optimism",
-      "price": 0.0678,
-      "change": -4.94,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0792,
-      "rsi14": 26.9,
-      "macd": {
-        "value": -0.0102,
-        "signal": -0.0107,
-        "histogram": 0.0005,
         "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "50.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "JUP/USDT",
-      "name": "Jupiter",
-      "price": 0.236,
-      "change": -4.94,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.2431,
-      "rsi14": 45.8,
-      "macd": {
-        "value": -0.0096,
-        "signal": -0.0112,
-        "histogram": 0.0016,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "19.0M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "AXS/USDT",
-      "name": "Axie Infinity",
-      "price": 0.6209,
-      "change": -4.94,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.6892,
-      "rsi14": 30.4,
-      "macd": {
-        "value": -0.0666,
-        "signal": -0.0752,
-        "histogram": 0.0086,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "9.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "QTUM/USDT",
-      "name": "Qtum",
-      "price": 0.6086,
-      "change": -4.98,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.6562,
-      "rsi14": 32.3,
-      "macd": {
-        "value": -0.0382,
-        "signal": -0.0443,
-        "histogram": 0.0061,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "2.9M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ORDI/USDT",
-      "name": "ORDI",
-      "price": 2.52,
-      "change": -5.1,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 2.78,
-      "rsi14": 32.8,
-      "macd": {
-        "value": -0.2289,
-        "signal": -0.2521,
-        "histogram": 0.0233,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "5.8M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "ICP/USDT",
-      "name": "Internet Computer",
-      "price": 1.89,
-      "change": -5.11,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 2.16,
-      "rsi14": 34.1,
-      "macd": {
-        "value": -0.1701,
-        "signal": -0.1652,
-        "histogram": -0.0049,
-        "trend": "Bearish Momentum"
-      },
-      "action_signal": "SELL",
-      "volume": "36.2M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "BEAM/USDT",
-      "name": "Beam",
-      "price": 0.0031,
-      "change": -5.24,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0036,
-      "rsi14": 36.8,
-      "macd": {
-        "value": -0.0002,
-        "signal": -0.0001,
-        "histogram": -0.0001,
-        "trend": "Neutral"
-      },
-      "action_signal": "SELL",
-      "volume": "3.7M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "1INCH/USDT",
-      "name": "1inch Network",
-      "price": 0.0547,
-      "change": -5.39,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0646,
-      "rsi14": 19.7,
-      "macd": {
-        "value": -0.0066,
-        "signal": -0.0065,
-        "histogram": -0.0002,
-        "trend": "Bearish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "5.7M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "NOT/USDT",
-      "name": "Notcoin",
-      "price": 0.0003,
-      "change": -5.41,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0003,
-      "rsi14": 36.2,
-      "macd": {
-        "value": -0.0,
-        "signal": -0.0,
-        "histogram": 0.0,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "2.1M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "RENDER/USDT",
-      "name": "Render",
-      "price": 1.31,
-      "change": -5.5,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 1.4,
-      "rsi14": 40.6,
-      "macd": {
-        "value": -0.0805,
-        "signal": -0.0893,
-        "histogram": 0.0088,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "19.0M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "STRK/USDT",
-      "name": "Starknet",
-      "price": 0.0303,
-      "change": -5.52,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0339,
-      "rsi14": 36.2,
-      "macd": {
-        "value": -0.0037,
-        "signal": -0.0042,
-        "histogram": 0.0006,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "1.9K",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "SAND/USDT",
-      "name": "The Sandbox",
-      "price": 0.0329,
-      "change": -5.61,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0364,
-      "rsi14": 34.2,
-      "macd": {
-        "value": -0.0033,
-        "signal": -0.0037,
-        "histogram": 0.0004,
-        "trend": "Bullish Momentum"
-      },
-      "action_signal": "WAIT",
-      "volume": "12.3M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "HNT/USDT",
-      "name": "Helium",
-      "price": 0.2156,
-      "change": -5.7,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.242,
-      "rsi14": 31.1,
-      "macd": {
-        "value": -0.0295,
-        "signal": -0.0359,
-        "histogram": 0.0063,
-        "trend": "Bullish"
       },
       "action_signal": "WAIT",
       "volume": "1.5M",
       "confidence": "50%"
     },
     {
-      "ticker": "VET/USDT",
-      "name": "VeChain",
-      "price": 0.0047,
-      "change": -5.71,
+      "ticker": "OP/USDT",
+      "name": "Optimism",
+      "price": 0.069,
+      "change": 1.03,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.005,
-      "rsi14": 38.9,
+      "ema20_value": 0.0783,
+      "rsi14": 28.8,
       "macd": {
-        "value": -0.0003,
-        "signal": -0.0004,
-        "histogram": 0.0001,
-        "trend": "Bullish"
+        "value": -0.0097,
+        "signal": -0.0105,
+        "histogram": 0.0008,
+        "trend": "Bullish Momentum"
       },
       "action_signal": "WAIT",
-      "volume": "6.8M",
+      "volume": "84.8M",
       "confidence": "50%"
     },
     {
-      "ticker": "ROSE/USDT",
-      "name": "Oasis Network",
-      "price": 0.0042,
-      "change": -5.73,
+      "ticker": "ZEC/USDT",
+      "name": "Zcash",
+      "price": 726.27,
+      "change": 1.03,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0047,
-      "rsi14": 30.3,
+      "ema20_value": 851.69,
+      "rsi14": 34.3,
       "macd": {
-        "value": -0.0005,
-        "signal": -0.0006,
-        "histogram": 0.0001,
+        "value": -111.98,
+        "signal": -109.38,
+        "histogram": -2.6,
+        "trend": "Neutral"
+      },
+      "action_signal": "SELL",
+      "volume": "634.1M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "ICP/USDT",
+      "name": "Internet Computer",
+      "price": 1.9,
+      "change": 0.66,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 2.14,
+      "rsi14": 34.6,
+      "macd": {
+        "value": -0.1706,
+        "signal": -0.1659,
+        "histogram": -0.0047,
+        "trend": "Neutral"
+      },
+      "action_signal": "SELL",
+      "volume": "34.4M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "KAVA/USDT",
+      "name": "Kava",
+      "price": 0.027,
+      "change": 0.57,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0351,
+      "rsi14": 18.9,
+      "macd": {
+        "value": -0.0097,
+        "signal": -0.0103,
+        "histogram": 0.0006,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "10.6M",
+      "confidence": "60%"
+    },
+    {
+      "ticker": "TAO/USDT",
+      "name": "Bittensor",
+      "price": 182.71,
+      "change": 0.53,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 194.88,
+      "rsi14": 35.9,
+      "macd": {
+        "value": -13.13,
+        "signal": -14.68,
+        "histogram": 1.55,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "90.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "LINK/USDT",
+      "name": "Chainlink",
+      "price": 9.07,
+      "change": 0.31,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 9.41,
+      "rsi14": 39.8,
+      "macd": {
+        "value": -0.4962,
+        "signal": -0.6166,
+        "histogram": 0.1203,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "259.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "HNT/USDT",
+      "name": "Helium",
+      "price": 0.2162,
+      "change": 0.29,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.2397,
+      "rsi14": 31.2,
+      "macd": {
+        "value": -0.0284,
+        "signal": -0.0347,
+        "histogram": 0.0063,
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
@@ -8341,193 +7225,625 @@
       "confidence": "50%"
     },
     {
-      "ticker": "FLOW/USDT",
-      "name": "Flow",
-      "price": 0.0139,
-      "change": -5.81,
+      "ticker": "BSV/USDT",
+      "name": "Bitcoin SV",
+      "price": 14.07,
+      "change": 0.26,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0166,
-      "rsi14": 22.5,
+      "ema20_value": 14.77,
+      "rsi14": 34.7,
       "macd": {
-        "value": -0.0024,
-        "signal": -0.0026,
-        "histogram": 0.0002,
+        "value": -0.6971,
+        "signal": -0.7687,
+        "histogram": 0.0716,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "6.9M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ALGO/USDT",
+      "name": "Algorand",
+      "price": 0.0778,
+      "change": 0.2,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0818,
+      "rsi14": 39.0,
+      "macd": {
+        "value": -0.0045,
+        "signal": -0.0056,
+        "histogram": 0.0011,
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "1.4M",
+      "volume": "50.7M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "DOGE/USDT",
+      "name": "Dogecoin",
+      "price": 0.0568,
+      "change": 0.13,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0599,
+      "rsi14": 34.1,
+      "macd": {
+        "value": -0.0043,
+        "signal": -0.005,
+        "histogram": 0.0007,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "375.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "BTC/USDT",
+      "name": "Bitcoin",
+      "price": 59392.73,
+      "change": 0.12,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 63853.64,
+      "rsi14": 25.9,
+      "macd": {
+        "value": -4229.84,
+        "signal": -4435.03,
+        "histogram": 205.19,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "20.94B",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "MINA/USDT",
+      "name": "Mina",
+      "price": 0.0395,
+      "change": 0.1,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0454,
+      "rsi14": 28.8,
+      "macd": {
+        "value": -0.0059,
+        "signal": -0.0068,
+        "histogram": 0.0009,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "4.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "SOL/USDT",
+      "name": "Solana",
+      "price": 70.43,
+      "change": -0.04,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 75.01,
+      "rsi14": 32.0,
+      "macd": {
+        "value": -5.54,
+        "signal": -6.43,
+        "histogram": 0.8968,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "2.04B",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "FIL/USDT",
+      "name": "Filecoin",
+      "price": 0.5073,
+      "change": -0.07,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.5998,
+      "rsi14": 24.1,
+      "macd": {
+        "value": -0.0828,
+        "signal": -0.0887,
+        "histogram": 0.0059,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "53.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "WIF/USDT",
+      "name": "dogwifhat",
+      "price": 0.1352,
+      "change": -0.13,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1383,
+      "rsi14": 43.2,
+      "macd": {
+        "value": -0.0096,
+        "signal": -0.0129,
+        "histogram": 0.0033,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "50.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "CRO/USDT",
+      "name": "Cronos",
+      "price": 0.0391,
+      "change": -0.2,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0425,
+      "rsi14": 27.8,
+      "macd": {
+        "value": -0.0031,
+        "signal": -0.0033,
+        "histogram": 0.0002,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "3.9M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "CAKE/USDT",
+      "name": "PancakeSwap",
+      "price": 1.54,
+      "change": -0.26,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 1.63,
+      "rsi14": 34.6,
+      "macd": {
+        "value": -0.1028,
+        "signal": -0.1196,
+        "histogram": 0.0169,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "17.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "SEI/USDT",
+      "name": "Sei",
+      "price": 0.0368,
+      "change": -0.38,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0388,
+      "rsi14": 39.5,
+      "macd": {
+        "value": -0.0033,
+        "signal": -0.0041,
+        "histogram": 0.0008,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "31.3M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "BCH/USDT",
+      "name": "Bitcoin Cash",
+      "price": 210.51,
+      "change": -0.41,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 215.62,
+      "rsi14": 40.8,
+      "macd": {
+        "value": -12.79,
+        "signal": -16.16,
+        "histogram": 3.37,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "137.8M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ETH/USDT",
+      "name": "Ethereum",
+      "price": 1638.8,
+      "change": -0.44,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 1797.04,
+      "rsi14": 26.6,
+      "macd": {
+        "value": -143.77,
+        "signal": -152.36,
+        "histogram": 8.59,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "7.51B",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "WBNB/USDT",
+      "name": "Wrapped BNB",
+      "price": 549.12,
+      "change": -0.48,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 585.82,
+      "rsi14": 27.1,
+      "macd": {
+        "value": -36.67,
+        "signal": -38.87,
+        "histogram": 2.21,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "189.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "BNB/USDT",
+      "name": "BNB",
+      "price": 548.91,
+      "change": -0.5,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 586.01,
+      "rsi14": 27.8,
+      "macd": {
+        "value": -36.69,
+        "signal": -38.86,
+        "histogram": 2.17,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "852.7M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "TRX/USDT",
+      "name": "TRON",
+      "price": 0.2977,
+      "change": -0.57,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.3071,
+      "rsi14": 33.3,
+      "macd": {
+        "value": -0.0052,
+        "signal": -0.005,
+        "histogram": -0.0003,
+        "trend": "Bearish Momentum"
+      },
+      "action_signal": "SELL",
+      "volume": "274.0M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "NEO/USDT",
+      "name": "NEO",
+      "price": 1.47,
+      "change": -0.61,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 1.61,
+      "rsi14": 29.3,
+      "macd": {
+        "value": -0.1168,
+        "signal": -0.1289,
+        "histogram": 0.0121,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "2.7M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ETC/USDT",
+      "name": "Ethereum Classic",
+      "price": 5.66,
+      "change": -0.73,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 6.03,
+      "rsi14": 35.6,
+      "macd": {
+        "value": -0.343,
+        "signal": -0.3962,
+        "histogram": 0.0532,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "20.0M",
       "confidence": "50%"
     },
     {
       "ticker": "FLOKI/USDT",
       "name": "FLOKI",
       "price": 0.0,
-      "change": -6.06,
+      "change": -0.75,
       "ema20_status": "Below EMA 20",
       "ema20_value": 0.0,
-      "rsi14": 33.5,
+      "rsi14": 33.2,
       "macd": {
         "value": -0.0,
         "signal": -0.0,
         "histogram": 0.0,
-        "trend": "Bullish"
+        "trend": "Bullish Momentum"
       },
       "action_signal": "WAIT",
-      "volume": "14.0M",
+      "volume": "13.8M",
       "confidence": "50%"
     },
     {
-      "ticker": "DYDX/USDT",
-      "name": "dYdX",
-      "price": 0.067,
-      "change": -6.06,
+      "ticker": "XRP/USDT",
+      "name": "Ripple",
+      "price": 0.931,
+      "change": -0.85,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0783,
-      "rsi14": 25.9,
+      "ema20_value": 0.9872,
+      "rsi14": 32.5,
       "macd": {
-        "value": -0.0091,
-        "signal": -0.0095,
-        "histogram": 0.0005,
-        "trend": "Bullish"
+        "value": -0.0658,
+        "signal": -0.0773,
+        "histogram": 0.0115,
+        "trend": "Bullish Momentum"
       },
       "action_signal": "WAIT",
-      "volume": "2.1M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "CORE/USDT",
-      "name": "Core",
-      "price": 0.0086,
-      "change": -6.09,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0106,
-      "rsi14": 21.9,
-      "macd": {
-        "value": -0.0014,
-        "signal": -0.0015,
-        "histogram": 0.0001,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "2.3M",
-      "confidence": "60%"
-    },
-    {
-      "ticker": "THETA/USDT",
-      "name": "Theta Network",
-      "price": 0.1288,
-      "change": -6.14,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.136,
-      "rsi14": 37.5,
-      "macd": {
-        "value": -0.0081,
-        "signal": -0.0106,
-        "histogram": 0.0024,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "3.4M",
-      "confidence": "50%"
-    },
-    {
-      "ticker": "PYTH/USDT",
-      "name": "Pyth Network",
-      "price": 0.0455,
-      "change": -6.24,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0536,
-      "rsi14": 31.7,
-      "macd": {
-        "value": -0.0052,
-        "signal": -0.0051,
-        "histogram": -0.0001,
-        "trend": "Bearish Momentum"
-      },
-      "action_signal": "SELL",
-      "volume": "9.3M",
-      "confidence": "98%"
-    },
-    {
-      "ticker": "MINA/USDT",
-      "name": "Mina",
-      "price": 0.0393,
-      "change": -6.33,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.046,
-      "rsi14": 28.7,
-      "macd": {
-        "value": -0.006,
-        "signal": -0.0069,
-        "histogram": 0.0009,
-        "trend": "Bullish"
-      },
-      "action_signal": "WAIT",
-      "volume": "3.8M",
+      "volume": "1.32B",
       "confidence": "50%"
     },
     {
       "ticker": "SNX/USDT",
       "name": "Synthetix",
-      "price": 0.1378,
-      "change": -6.87,
+      "price": 0.1381,
+      "change": -0.9,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.1536,
-      "rsi14": 35.7,
+      "ema20_value": 0.1522,
+      "rsi14": 35.8,
       "macd": {
-        "value": -0.011,
-        "signal": -0.012,
-        "histogram": 0.0011,
+        "value": -0.0108,
+        "signal": -0.0118,
+        "histogram": 0.001,
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "5.8M",
+      "volume": "5.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "SUI/USDT",
+      "name": "Sui",
+      "price": 0.6479,
+      "change": -0.98,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.7126,
+      "rsi14": 31.7,
+      "macd": {
+        "value": -0.0603,
+        "signal": -0.0655,
+        "histogram": 0.0052,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "209.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "PENDLE/USDT",
+      "name": "Pendle",
+      "price": 1.15,
+      "change": -0.98,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 1.36,
+      "rsi14": 21.8,
+      "macd": {
+        "value": -0.1529,
+        "signal": -0.1531,
+        "histogram": 0.0003,
+        "trend": "Bullish Crossover"
+      },
+      "action_signal": "WAIT",
+      "volume": "31.1M",
+      "confidence": "60%"
+    },
+    {
+      "ticker": "CFX/USDT",
+      "name": "Conflux",
+      "price": 0.0329,
+      "change": -1.0,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0352,
+      "rsi14": 36.9,
+      "macd": {
+        "value": -0.003,
+        "signal": -0.0036,
+        "histogram": 0.0006,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "7.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "WLD/USDT",
+      "name": "Worldcoin",
+      "price": 0.2373,
+      "change": -1.03,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.2676,
+      "rsi14": 29.8,
+      "macd": {
+        "value": -0.0365,
+        "signal": -0.0429,
+        "histogram": 0.0065,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "199.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "1INCH/USDT",
+      "name": "1inch Network",
+      "price": 0.0542,
+      "change": -1.03,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0636,
+      "rsi14": 19.1,
+      "macd": {
+        "value": -0.0067,
+        "signal": -0.0065,
+        "histogram": -0.0001,
+        "trend": "Neutral"
+      },
+      "action_signal": "WAIT",
+      "volume": "5.2M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "KAS/USDT",
+      "name": "Kaspa",
+      "price": 0.0257,
+      "change": -1.16,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0274,
+      "rsi14": 35.2,
+      "macd": {
+        "value": -0.0016,
+        "signal": -0.0018,
+        "histogram": 0.0003,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "4.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "SAND/USDT",
+      "name": "The Sandbox",
+      "price": 0.0326,
+      "change": -1.26,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0361,
+      "rsi14": 33.6,
+      "macd": {
+        "value": -0.0033,
+        "signal": -0.0036,
+        "histogram": 0.0004,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "10.4M",
       "confidence": "50%"
     },
     {
       "ticker": "EOS/USDT",
       "name": "EOS",
-      "price": 0.0613,
-      "change": -6.89,
+      "price": 0.0609,
+      "change": -1.34,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0686,
-      "rsi14": 32.2,
+      "ema20_value": 0.0679,
+      "rsi14": 31.7,
       "macd": {
         "value": -0.0048,
-        "signal": -0.0053,
-        "histogram": 0.0004,
+        "signal": -0.0051,
+        "histogram": 0.0003,
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "61.0K",
+      "volume": "80.6K",
       "confidence": "50%"
     },
     {
-      "ticker": "ASTR/USDT",
-      "name": "Astar",
-      "price": 0.0043,
-      "change": -7.06,
+      "ticker": "LTC/USDT",
+      "name": "Litecoin",
+      "price": 43.15,
+      "change": -1.37,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0047,
-      "rsi14": 34.8,
+      "ema20_value": 45.02,
+      "rsi14": 39.3,
       "macd": {
-        "value": -0.0003,
-        "signal": -0.0004,
-        "histogram": 0.0001,
+        "value": -2.75,
+        "signal": -3.41,
+        "histogram": 0.6583,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "154.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "BAT/USDT",
+      "name": "Basic Attention Token",
+      "price": 0.0728,
+      "change": -1.38,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0901,
+      "rsi14": 29.5,
+      "macd": {
+        "value": -0.0143,
+        "signal": -0.0143,
+        "histogram": 0.0,
+        "trend": "Bullish Crossover"
+      },
+      "action_signal": "WAIT",
+      "volume": "6.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "AKT/USDT",
+      "name": "Akash Network",
+      "price": 0.4632,
+      "change": -1.39,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.5162,
+      "rsi14": 36.1,
+      "macd": {
+        "value": -0.0374,
+        "signal": -0.0383,
+        "histogram": 0.0009,
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "637.9K",
+      "volume": "2.2M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "APT/USDT",
+      "name": "Aptos",
+      "price": 0.3719,
+      "change": -1.42,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.4365,
+      "rsi14": 26.6,
+      "macd": {
+        "value": -0.0654,
+        "signal": -0.0713,
+        "histogram": 0.0059,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "21.8M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ENJ/USDT",
+      "name": "Enjin Coin",
+      "price": 0.018,
+      "change": -1.47,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0196,
+      "rsi14": 33.3,
+      "macd": {
+        "value": -0.0014,
+        "signal": -0.0017,
+        "histogram": 0.0002,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "2.3M",
       "confidence": "50%"
     },
     {
       "ticker": "AEVO/USDT",
       "name": "Aevo",
-      "price": 0.0156,
-      "change": -7.54,
+      "price": 0.0155,
+      "change": -1.52,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0169,
-      "rsi14": 37.7,
+      "ema20_value": 0.0168,
+      "rsi14": 37.1,
       "macd": {
         "value": -0.0012,
         "signal": -0.0013,
@@ -8535,50 +7851,752 @@
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "1.8M",
+      "volume": "1.2M",
       "confidence": "50%"
     },
     {
-      "ticker": "CHZ/USDT",
-      "name": "Chiliz",
-      "price": 0.0085,
-      "change": -7.73,
+      "ticker": "HBAR/USDT",
+      "name": "Hedera",
+      "price": 0.0514,
+      "change": -1.57,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0097,
-      "rsi14": 27.0,
+      "ema20_value": 0.0565,
+      "rsi14": 30.2,
       "macd": {
-        "value": -0.0009,
-        "signal": -0.0009,
-        "histogram": 0.0001,
-        "trend": "Bullish"
+        "value": -0.0051,
+        "signal": -0.0057,
+        "histogram": 0.0007,
+        "trend": "Bullish Momentum"
       },
       "action_signal": "WAIT",
-      "volume": "9.9M",
+      "volume": "35.1M",
       "confidence": "50%"
     },
     {
       "ticker": "MKR/USDT",
       "name": "Maker",
-      "price": 1081.81,
-      "change": -8.47,
+      "price": 1063.17,
+      "change": -1.57,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 1234.52,
-      "rsi14": 43.1,
+      "ema20_value": 1218.38,
+      "rsi14": 42.5,
       "macd": {
-        "value": -99.11,
-        "signal": -97.56,
-        "histogram": -1.56,
+        "value": -102.24,
+        "signal": -100.17,
+        "histogram": -2.06,
         "trend": "Bearish Momentum"
       },
       "action_signal": "SELL",
-      "volume": "--",
+      "volume": "215.7K",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "NEAR/USDT",
+      "name": "NEAR Protocol",
+      "price": 2.91,
+      "change": -1.64,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 3.2,
+      "rsi14": 35.7,
+      "macd": {
+        "value": -0.2764,
+        "signal": -0.3128,
+        "histogram": 0.0364,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "344.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "AR/USDT",
+      "name": "Arweave",
+      "price": 2.14,
+      "change": -1.65,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 2.49,
+      "rsi14": 28.4,
+      "macd": {
+        "value": -0.2733,
+        "signal": -0.2822,
+        "histogram": 0.0089,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "5.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "PYTH/USDT",
+      "name": "Pyth Network",
+      "price": 0.045,
+      "change": -1.77,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0528,
+      "rsi14": 31.1,
+      "macd": {
+        "value": -0.0052,
+        "signal": -0.0051,
+        "histogram": -0.0001,
+        "trend": "Bearish Momentum"
+      },
+      "action_signal": "SELL",
+      "volume": "9.7M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "FET/USDT",
+      "name": "Artificial Superintelligence",
+      "price": 0.1217,
+      "change": -1.78,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.127,
+      "rsi14": 40.6,
+      "macd": {
+        "value": -0.0112,
+        "signal": -0.014,
+        "histogram": 0.0027,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "136.8M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "AAVE/USDT",
+      "name": "Aave",
+      "price": 90.36,
+      "change": -1.8,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 103.73,
+      "rsi14": 27.7,
+      "macd": {
+        "value": -10.2,
+        "signal": -10.36,
+        "histogram": 0.1519,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "157.9M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "RENDER/USDT",
+      "name": "Render",
+      "price": 1.29,
+      "change": -1.81,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 1.39,
+      "rsi14": 39.3,
+      "macd": {
+        "value": -0.0793,
+        "signal": -0.0873,
+        "histogram": 0.0079,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "14.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "THETA/USDT",
+      "name": "Theta Network",
+      "price": 0.1282,
+      "change": -1.84,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1354,
+      "rsi14": 36.9,
+      "macd": {
+        "value": -0.0077,
+        "signal": -0.0099,
+        "histogram": 0.0022,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "3.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "UNI/USDT",
+      "name": "Uniswap",
+      "price": 4.59,
+      "change": -1.91,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 5.19,
+      "rsi14": 33.6,
+      "macd": {
+        "value": -0.5485,
+        "signal": -0.5868,
+        "histogram": 0.0383,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "208.7M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "QTUM/USDT",
+      "name": "Qtum",
+      "price": 0.5968,
+      "change": -2.0,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.6506,
+      "rsi14": 30.5,
+      "macd": {
+        "value": -0.0383,
+        "signal": -0.0429,
+        "histogram": 0.0046,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "3.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ORDI/USDT",
+      "name": "ORDI",
+      "price": 2.48,
+      "change": -2.02,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 2.75,
+      "rsi14": 31.6,
+      "macd": {
+        "value": -0.2246,
+        "signal": -0.2457,
+        "histogram": 0.0211,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "8.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "XLM/USDT",
+      "name": "Stellar",
+      "price": 0.1209,
+      "change": -2.06,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1343,
+      "rsi14": 28.6,
+      "macd": {
+        "value": -0.01,
+        "signal": -0.0104,
+        "histogram": 0.0004,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "80.8M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ATOM/USDT",
+      "name": "Cosmos",
+      "price": 1.15,
+      "change": -2.08,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 1.27,
+      "rsi14": 33.5,
+      "macd": {
+        "value": -0.0789,
+        "signal": -0.0809,
+        "histogram": 0.002,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "30.9M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "AVAX/USDT",
+      "name": "Avalanche",
+      "price": 6.32,
+      "change": -2.11,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 7.06,
+      "rsi14": 29.0,
+      "macd": {
+        "value": -0.5695,
+        "signal": -0.5866,
+        "histogram": 0.0171,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "210.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ADA/USDT",
+      "name": "Cardano",
+      "price": 0.1425,
+      "change": -2.14,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1552,
+      "rsi14": 29.7,
+      "macd": {
+        "value": -0.0119,
+        "signal": -0.0135,
+        "histogram": 0.0016,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "167.9M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "AXS/USDT",
+      "name": "Axie Infinity",
+      "price": 0.6068,
+      "change": -2.14,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.6813,
+      "rsi14": 28.9,
+      "macd": {
+        "value": -0.0653,
+        "signal": -0.0731,
+        "histogram": 0.0078,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "10.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "RUNE/USDT",
+      "name": "THORChain",
+      "price": 0.5588,
+      "change": -2.17,
+      "ema20_status": "Above EMA 20",
+      "ema20_value": 0.5496,
+      "rsi14": 50.0,
+      "macd": {
+        "value": -0.0127,
+        "signal": -0.0229,
+        "histogram": 0.0102,
+        "trend": "Bullish"
+      },
+      "action_signal": "BUY",
+      "volume": "2.8M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "NOT/USDT",
+      "name": "Notcoin",
+      "price": 0.0003,
+      "change": -2.2,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0003,
+      "rsi14": 34.7,
+      "macd": {
+        "value": -0.0,
+        "signal": -0.0,
+        "histogram": 0.0,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "3.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "STX/USDT",
+      "name": "Stacks",
+      "price": 0.2583,
+      "change": -2.33,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.2733,
+      "rsi14": 39.0,
+      "macd": {
+        "value": -0.0155,
+        "signal": -0.0179,
+        "histogram": 0.0024,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "9.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "TWT/USDT",
+      "name": "Trust Wallet Token",
+      "price": 0.2854,
+      "change": -2.36,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.3325,
+      "rsi14": 23.8,
+      "macd": {
+        "value": -0.0322,
+        "signal": -0.0316,
+        "histogram": -0.0006,
+        "trend": "Bearish Momentum"
+      },
+      "action_signal": "SELL",
+      "volume": "2.9M",
+      "confidence": "90%"
+    },
+    {
+      "ticker": "ASTR/USDT",
+      "name": "Astar",
+      "price": 0.0042,
+      "change": -2.38,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0046,
+      "rsi14": 32.7,
+      "macd": {
+        "value": -0.0003,
+        "signal": -0.0004,
+        "histogram": 0.0001,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "638.7K",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ARB/USDT",
+      "name": "Arbitrum",
+      "price": 0.1085,
+      "change": -2.59,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1253,
+      "rsi14": 28.7,
+      "macd": {
+        "value": -0.0136,
+        "signal": -0.0139,
+        "histogram": 0.0002,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "49.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "DOT/USDT",
+      "name": "Polkadot",
+      "price": 0.624,
+      "change": -2.64,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.7201,
+      "rsi14": 23.8,
+      "macd": {
+        "value": -0.0761,
+        "signal": -0.081,
+        "histogram": 0.0049,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "59.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "BEAM/USDT",
+      "name": "Beam",
+      "price": 0.003,
+      "change": -2.64,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0035,
+      "rsi14": 35.6,
+      "macd": {
+        "value": -0.0002,
+        "signal": -0.0001,
+        "histogram": -0.0001,
+        "trend": "Neutral"
+      },
+      "action_signal": "SELL",
+      "volume": "3.1M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "EGLD/USDT",
+      "name": "MultiversX",
+      "price": 2.15,
+      "change": -2.67,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 2.49,
+      "rsi14": 26.0,
+      "macd": {
+        "value": -0.2681,
+        "signal": -0.2791,
+        "histogram": 0.011,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "4.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "MANA/USDT",
+      "name": "Decentraland",
+      "price": 0.0537,
+      "change": -2.9,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0603,
+      "rsi14": 27.9,
+      "macd": {
+        "value": -0.005,
+        "signal": -0.0053,
+        "histogram": 0.0003,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "6.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ROSE/USDT",
+      "name": "Oasis Network",
+      "price": 0.0041,
+      "change": -3.04,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0047,
+      "rsi14": 29.1,
+      "macd": {
+        "value": -0.0005,
+        "signal": -0.0005,
+        "histogram": 0.0001,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "1.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "CHZ/USDT",
+      "name": "Chiliz",
+      "price": 0.0083,
+      "change": -3.14,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0096,
+      "rsi14": 25.4,
+      "macd": {
+        "value": -0.0009,
+        "signal": -0.0009,
+        "histogram": 0.0,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "12.5M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ENA/USDT",
+      "name": "Ethena",
+      "price": 0.0976,
+      "change": -3.24,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1158,
+      "rsi14": 28.3,
+      "macd": {
+        "value": -0.0183,
+        "signal": -0.0204,
+        "histogram": 0.0021,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "173.4M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "VET/USDT",
+      "name": "VeChain",
+      "price": 0.0046,
+      "change": -3.46,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0049,
+      "rsi14": 36.2,
+      "macd": {
+        "value": -0.0003,
+        "signal": -0.0004,
+        "histogram": 0.0001,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "6.6M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "CRV/USDT",
+      "name": "Curve DAO",
+      "price": 0.1666,
+      "change": -3.5,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.1996,
+      "rsi14": 22.6,
+      "macd": {
+        "value": -0.029,
+        "signal": -0.0312,
+        "histogram": 0.0022,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "24.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "ONDO/USDT",
+      "name": "Ondo",
+      "price": 0.274,
+      "change": -3.52,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.3064,
+      "rsi14": 29.9,
+      "macd": {
+        "value": -0.0278,
+        "signal": -0.0304,
+        "histogram": 0.0026,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "164.2M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "QNT/USDT",
+      "name": "Quant",
+      "price": 135.52,
+      "change": -4.13,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 154.17,
+      "rsi14": 32.6,
+      "macd": {
+        "value": -12.25,
+        "signal": -12.87,
+        "histogram": 0.6185,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "42.2M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "INJ/USDT",
+      "name": "Injective",
+      "price": 6.02,
+      "change": -4.18,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 6.63,
+      "rsi14": 38.7,
+      "macd": {
+        "value": -0.4181,
+        "signal": -0.3853,
+        "histogram": -0.0328,
+        "trend": "Neutral"
+      },
+      "action_signal": "SELL",
+      "volume": "58.4M",
+      "confidence": "98%"
+    },
+    {
+      "ticker": "LDO/USDT",
+      "name": "Lido DAO",
+      "price": 0.2286,
+      "change": -4.21,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.2612,
+      "rsi14": 27.3,
+      "macd": {
+        "value": -0.0285,
+        "signal": -0.03,
+        "histogram": 0.0015,
+        "trend": "Bullish Momentum"
+      },
+      "action_signal": "WAIT",
+      "volume": "59.0M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "IOTA/USDT",
+      "name": "IOTA",
+      "price": 0.0309,
+      "change": -4.36,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0328,
+      "rsi14": 36.6,
+      "macd": {
+        "value": -0.002,
+        "signal": -0.0025,
+        "histogram": 0.0005,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "3.8M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "STRK/USDT",
+      "name": "Starknet",
+      "price": 0.0288,
+      "change": -5.1,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0335,
+      "rsi14": 33.7,
+      "macd": {
+        "value": -0.0036,
+        "signal": -0.0041,
+        "histogram": 0.0005,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "1.7K",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "JASMY/USDT",
+      "name": "JasmyCoin",
+      "price": 0.003,
+      "change": -5.11,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0033,
+      "rsi14": 30.0,
+      "macd": {
+        "value": -0.0002,
+        "signal": -0.0003,
+        "histogram": 0.0,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "5.1M",
+      "confidence": "50%"
+    },
+    {
+      "ticker": "CORE/USDT",
+      "name": "Core",
+      "price": 0.008,
+      "change": -6.24,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 0.0104,
+      "rsi14": 19.6,
+      "macd": {
+        "value": -0.0014,
+        "signal": -0.0014,
+        "histogram": 0.0,
+        "trend": "Bullish"
+      },
+      "action_signal": "WAIT",
+      "volume": "3.0M",
+      "confidence": "60%"
+    },
+    {
+      "ticker": "XMR/USDT",
+      "name": "Monero",
+      "price": 403.57,
+      "change": -6.62,
+      "ema20_status": "Below EMA 20",
+      "ema20_value": 489.78,
+      "rsi14": 32.9,
+      "macd": {
+        "value": -35.88,
+        "signal": -28.09,
+        "histogram": -7.79,
+        "trend": "Bearish Momentum"
+      },
+      "action_signal": "SELL",
+      "volume": "80.7M",
       "confidence": "98%"
     },
     {
       "ticker": "SHIB/USDT",
       "name": "Shiba Inu",
       "price": 0.0,
-      "change": -11.0,
+      "change": -11.5,
       "ema20_status": "Below EMA 20",
       "ema20_value": 0.0,
       "rsi14": 0.0,
@@ -8589,43 +8607,25 @@
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "34.5M",
+      "volume": "47.9M",
       "confidence": "60%"
-    },
-    {
-      "ticker": "PEPE/USDT",
-      "name": "Pepe",
-      "price": 0.0,
-      "change": -16.0,
-      "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0,
-      "rsi14": 40.8,
-      "macd": {
-        "value": -0.0,
-        "signal": -0.0,
-        "histogram": -0.0,
-        "trend": "Neutral"
-      },
-      "action_signal": "SELL",
-      "volume": "180.1M",
-      "confidence": "98%"
     },
     {
       "ticker": "BLUR/USDT",
       "name": "Blur",
-      "price": 0.006,
-      "change": -24.52,
+      "price": 0.005,
+      "change": -15.83,
       "ema20_status": "Below EMA 20",
-      "ema20_value": 0.0077,
-      "rsi14": 39.4,
+      "ema20_value": 0.0074,
+      "rsi14": 35.8,
       "macd": {
-        "value": -0.0001,
+        "value": -0.0003,
         "signal": -0.0004,
-        "histogram": 0.0003,
+        "histogram": 0.0,
         "trend": "Bullish"
       },
       "action_signal": "WAIT",
-      "volume": "96.4M",
+      "volume": "120.4M",
       "confidence": "50%"
     }
   ]
